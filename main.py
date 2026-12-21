@@ -238,7 +238,6 @@ TWIG = rgb("6B4327")
 CREAM = rgb("FFF6E6")
 COFFEE = rgb("5A3320")
 GOLD = rgb("F5C242")
-GOLD_D = rgb("C99A21")
 PINK = rgb("F09A96")
 SKIN = rgb("F0BE9A")
 
